@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "L L",
+    "LLL",
+    "LLL"
+  ],
+  "key": {
+    "L": "eclipsia:lunarite_shard"
+  },
+  "result": {
+    "id": "eclipsia:lunarite_chestplate",
+    "count": 1
+  }
+}

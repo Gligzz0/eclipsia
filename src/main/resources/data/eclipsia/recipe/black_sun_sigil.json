@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "eclipsia:moon_tear",
+    "eclipsia:moon_tear",
+    "eclipsia:umbral_thread",
+    "eclipsia:umbral_thread",
+    "eclipsia:beetle_shell",
+    "eclipsia:beetle_shell",
+    "eclipsia:lunarite_block"
+  ],
+  "result": {
+    "id": "eclipsia:black_sun_sigil",
+    "count": 1
+  }
+}

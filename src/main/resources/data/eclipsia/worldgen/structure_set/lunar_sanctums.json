@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "eclipsia:lunar_sanctum",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1337,
+    "separation": 6,
+    "spacing": 14
+  }
+}

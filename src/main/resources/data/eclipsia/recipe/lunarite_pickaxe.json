@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "L": "eclipsia:lunarite_shard",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "eclipsia:lunarite_pickaxe",
+    "count": 1
+  }
+}

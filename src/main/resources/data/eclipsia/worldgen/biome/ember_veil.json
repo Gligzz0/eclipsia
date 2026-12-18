@@ -1,0 +1,46 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "eclipsia:shell_beetle",
+              "count": 3,
+              "weight": 70
+            },
+            {
+              "type": "eclipsia:shadow_stalker",
+              "count": 1,
+              "weight": 30
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/fog_color": "#3a0f0a",
+    "minecraft:visual/sky_color": "#14060a"
+  },
+  "carvers": [],
+  "downfall": 0.0,
+  "effects": {
+    "water_color": "#7a2a10"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "minecraft:amethyst_geode"
+    ],
+    [],
+    [],
+    [
+      "eclipsia:lunarite_ore"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.8
+}

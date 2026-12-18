@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "eclipsia:black_sun_core"
+    },
+    "title": {
+      "translate": "advancements.eclipsia.kill_black_sun.title"
+    },
+    "description": {
+      "translate": "advancements.eclipsia.kill_black_sun.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "eclipsia:black_sun"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "eclipsia:enter_eclipse"
+}

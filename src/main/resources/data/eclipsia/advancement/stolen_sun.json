@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "eclipsia:stolen_sun"
+    },
+    "title": {
+      "translate": "advancements.eclipsia.stolen_sun.title"
+    },
+    "description": {
+      "translate": "advancements.eclipsia.stolen_sun.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "eclipsia:stolen_sun"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "eclipsia:enter_eclipse"
+}

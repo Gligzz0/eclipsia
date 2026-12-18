@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "L L",
+    "L L"
+  ],
+  "key": {
+    "L": "eclipsia:lunarite_shard"
+  },
+  "result": {
+    "id": "eclipsia:lunarite_leggings",
+    "count": 1
+  }
+}

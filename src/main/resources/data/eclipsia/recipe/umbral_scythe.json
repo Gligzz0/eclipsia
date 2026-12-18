@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TTL",
+    "  S",
+    "  S"
+  ],
+  "key": {
+    "T": "eclipsia:umbral_thread",
+    "L": "eclipsia:lunarite_shard",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "eclipsia:umbral_scythe",
+    "count": 1
+  }
+}

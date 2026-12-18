@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 9,
+  "targets": [
+    {
+      "state": "eclipsia:lunarite_ore",
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "eclipsia:umbral_stone"
+      }
+    },
+    {
+      "state": "eclipsia:lunarite_ore",
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "eclipsia:lunar_stone"
+      }
+    }
+  ]
+}

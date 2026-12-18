@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "eclipsia:lunarite_block"
+  ],
+  "result": {
+    "id": "eclipsia:lunarite_shard",
+    "count": 9
+  }
+}

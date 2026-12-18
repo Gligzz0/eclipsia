@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "LGL",
+    "LLL"
+  ],
+  "key": {
+    "L": "eclipsia:lunarite_shard",
+    "G": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "eclipsia:moon_lantern",
+    "count": 2
+  }
+}
