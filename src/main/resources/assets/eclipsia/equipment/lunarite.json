@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "eclipsia:lunarite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "eclipsia:lunarite"
+      }
+    ]
+  }
+}
