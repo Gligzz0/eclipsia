@@ -137,7 +137,7 @@ public class BlackSun extends Monster {
         if (newPhase != this.phase) {
             this.phase = newPhase;
             for (ServerPlayer p : near) {
-                p.displayClientMessage(Component.translatable("msg.eclipsia.black_sun.phase" + newPhase), false);
+                p.sendSystemMessage(Component.translatable("msg.eclipsia.black_sun.phase" + newPhase));
             }
             if (newPhase == 3) {
                 AttributeInstance fly = this.getAttribute(Attributes.FLYING_SPEED);

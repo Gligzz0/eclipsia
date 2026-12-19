@@ -8,7 +8,7 @@ import com.eclipsia.item.AstrolabeItem;
 import com.eclipsia.item.ModFoodItem;
 import com.eclipsia.item.SigilItem;
 import com.eclipsia.item.StolenSunItem;
-import net.minecraft.Util;
+import net.minecraft.util.Util;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;

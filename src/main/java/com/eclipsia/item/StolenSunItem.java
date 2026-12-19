@@ -34,9 +34,9 @@ public class StolenSunItem extends Item {
 
             if (sl.getRandom().nextInt(6) == 0) {
                 player.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 100, 2));
-                player.displayClientMessage(Component.translatable("msg.eclipsia.stolen_sun.slap"), true);
+                player.sendOverlayMessage(Component.translatable("msg.eclipsia.stolen_sun.slap"));
             } else {
-                player.displayClientMessage(Component.translatable("msg.eclipsia.stolen_sun.use"), true);
+                player.sendOverlayMessage(Component.translatable("msg.eclipsia.stolen_sun.use"));
             }
             player.getCooldowns().addCooldown(player.getItemInHand(hand), 600);
         }

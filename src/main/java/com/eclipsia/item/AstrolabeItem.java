@@ -29,7 +29,7 @@ public class AstrolabeItem extends Item {
         boolean insideEclipse = from.dimension().equals(Eclipsia.ECLIPSE);
         ServerLevel dest = from.getServer().getLevel(insideEclipse ? Level.OVERWORLD : Eclipsia.ECLIPSE);
         if (dest == null) {
-            sp.displayClientMessage(Component.translatable("msg.eclipsia.astrolabe.fail"), true);
+            sp.sendOverlayMessage(Component.translatable("msg.eclipsia.astrolabe.fail"));
             return InteractionResult.FAIL;
         }
 
@@ -55,8 +55,8 @@ public class AstrolabeItem extends Item {
                 sp.getYRot(), sp.getXRot(), TeleportTransition.DO_NOTHING));
         sp.resetFallDistance();
         sp.getCooldowns().addCooldown(sp.getItemInHand(hand), 100);
-        sp.displayClientMessage(Component.translatable(insideEclipse
-                ? "msg.eclipsia.astrolabe.leave" : "msg.eclipsia.astrolabe.enter"), true);
+        sp.sendOverlayMessage(Component.translatable(insideEclipse
+                ? "msg.eclipsia.astrolabe.leave" : "msg.eclipsia.astrolabe.enter"));
         return InteractionResult.SUCCESS;
     }
 }

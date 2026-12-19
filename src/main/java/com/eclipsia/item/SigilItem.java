@@ -26,12 +26,12 @@ public class SigilItem extends Item {
             return InteractionResult.SUCCESS;
         }
         if (!sl.dimension().equals(Eclipsia.ECLIPSE)) {
-            if (player != null) player.displayClientMessage(Component.translatable("msg.eclipsia.sigil.wrong_dimension"), true);
+            if (player != null) player.sendOverlayMessage(Component.translatable("msg.eclipsia.sigil.wrong_dimension"));
             return InteractionResult.FAIL;
         }
         BlockPos clicked = ctx.getClickedPos();
         if (!sl.getEntitiesOfClass(BlackSun.class, new AABB(clicked).inflate(128)).isEmpty()) {
-            if (player != null) player.displayClientMessage(Component.translatable("msg.eclipsia.sigil.already"), true);
+            if (player != null) player.sendOverlayMessage(Component.translatable("msg.eclipsia.sigil.already"));
             return InteractionResult.FAIL;
         }
         BlockPos at = clicked.above(8);

@@ -57,7 +57,7 @@ public class ShadowStalker extends Monster {
                 look = look.normalize();
                 Vec3 dest = target.position().subtract(look.scale(2.0));
                 sl.sendParticles(ParticleTypes.LARGE_SMOKE, this.getX(), this.getY() + 1.0, this.getZ(), 25, 0.3, 0.8, 0.3, 0.02);
-                if (this.randomTeleport(dest.x, target.getY(), dest.z, true)) {
+                if (this.randomTeleport(dest.x, target.getY(), dest.z, true, state -> false)) {
                     sl.sendParticles(ParticleTypes.LARGE_SMOKE, this.getX(), this.getY() + 1.0, this.getZ(), 25, 0.3, 0.8, 0.3, 0.02);
                 }
             }
